@@ -1,0 +1,259 @@
+{
+  "reference_commit": "384b1187b25090cd8a926be5936b46782e19cc28",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.4.4",
+    "daqp": "0.8.7",
+    "scipy": "1.17.1",
+    "cpu_arch": "x86_64"
+  },
+  "input": {
+    "file": "pen_spin_029.npz",
+    "sha256": "e98758a98de685c25af16f8bcfdee01613f5aa4ee6f896847baebcae20e81ec8",
+    "field": "mediapipe_landmarks_w[:,0]",
+    "hand": "right",
+    "frames": 231
+  },
+  "reference_calibration": "Python and native use the final external 1.1.0 calibration files for both hands.",
+  "models": {
+    "right.urdf": "21695376ebcdb70eb7f9a71dd2bfb5738d8bc0d78dc894d13bb5ce7e94e7636c",
+    "robot_keypoints_21.yaml": "dc6d93c1573b023db48cb877387b37e1b232898fa1bd28abd91f0511cb3070e7",
+    "left.urdf": "eb30e1e8088b1e20838a9656c25b0e1116012da9996a9b926e32f3623833666b",
+    "robot_keypoints_21_right.yaml": "7633cc341a7d4519ca4590823394627e7c47e132dfa0ab7480e2df05aac99521",
+    "hand_profile.yaml": "14cd1ee7dbbf1465c2feb04fefb2b28cd8a602ef9d08de9184f7c6defc2bf7c7"
+  },
+  "metric": "Per-frame distance of each of the ten pairs of tips (landmarks 4,8,12,16,20), scaled from robot to human size by the ratio of frame-specific 5–17 widths, minus the same pair distance of the input hand. Pooled absolute errors over 231 frames and ten pairs in mm. P95 via numpy.percentile(..., 95).",
+  "synthetic": "Four 10-frame thumb-to-finger approach-hold-release trajectories per hand using a neutral FK hand, with minimum gap 6% of palm width; solver history reset between trajectories.",
+  "upstream_python": {
+    "off": {
+      "left_index": {
+        "near_ratio": 0.05999999999999993,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "left_middle": {
+        "near_ratio": 0.05999999999999995,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "left_ring": {
+        "near_ratio": 0.06000000000000003,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "left_pinky": {
+        "near_ratio": 0.05999999999999996,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "right_index": {
+        "near_ratio": 0.05999999999999993,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "right_middle": {
+        "near_ratio": 0.05999999999999995,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "right_ring": {
+        "near_ratio": 0.05999999999999985,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "right_pinky": {
+        "near_ratio": 0.06000000000000005,
+        "near_active_pairs": 0,
+        "full_gain_count": 5
+      },
+      "gap_err_mm": {
+        "mean": 2.9896496362993994,
+        "p95": 6.461277848494568
+      }
+    },
+    "on": {
+      "left_index": {
+        "near_ratio": 0.05999999999999993,
+        "near_active_pairs": 1,
+        "full_gain_count": 3
+      },
+      "left_middle": {
+        "near_ratio": 0.05999999999999995,
+        "near_active_pairs": 2,
+        "full_gain_count": 2
+      },
+      "left_ring": {
+        "near_ratio": 0.06000000000000003,
+        "near_active_pairs": 3,
+        "full_gain_count": 1
+      },
+      "left_pinky": {
+        "near_ratio": 0.05999999999999996,
+        "near_active_pairs": 2,
+        "full_gain_count": 2
+      },
+      "right_index": {
+        "near_ratio": 0.05999999999999993,
+        "near_active_pairs": 1,
+        "full_gain_count": 3
+      },
+      "right_middle": {
+        "near_ratio": 0.05999999999999995,
+        "near_active_pairs": 1,
+        "full_gain_count": 3
+      },
+      "right_ring": {
+        "near_ratio": 0.05999999999999985,
+        "near_active_pairs": 2,
+        "full_gain_count": 2
+      },
+      "right_pinky": {
+        "near_ratio": 0.06000000000000005,
+        "near_active_pairs": 2,
+        "full_gain_count": 2
+      },
+      "gap_err_mm": {
+        "mean": 4.465596268585337,
+        "p95": 18.026872332028045
+      }
+    },
+    "peak_near_joint_delta_deg": {
+      "left_index": 20.788347591434416,
+      "left_middle": 25.7199733007296,
+      "left_ring": 18.64644083892076,
+      "left_pinky": 17.572260196311912,
+      "right_index": 20.03393637949065,
+      "right_middle": 16.46989010431083,
+      "right_ring": 18.621005242510634,
+      "right_pinky": 17.706551644014585
+    }
+  },
+  "sdk_1_0_model_scope": "Original 1.0.0 external calibration; compare the right-hand clip against 1.1.0 using identical right-hand calibration.",
+  "sdk_1_0_default": {
+    "binary_sha256": "20475f8a09eef83cddd8f34dfd6cf4b93d67b25423dfb90a57b85ecafbb45972",
+    "mode": "on",
+    "mismatched_outputs": {
+      "left_index": 0,
+      "left_middle": 0,
+      "left_ring": 0,
+      "left_pinky": 0,
+      "right_index": 0,
+      "right_middle": 0,
+      "right_ring": 0,
+      "right_pinky": 0,
+      "clip": 0
+    },
+    "frames": {
+      "left_index": 10,
+      "left_middle": 10,
+      "left_ring": 10,
+      "left_pinky": 10,
+      "right_index": 10,
+      "right_middle": 10,
+      "right_ring": 10,
+      "right_pinky": 10,
+      "clip": 231
+    },
+    "gap_err_mm": {
+      "mean": 4.465596268585337,
+      "p95": 18.026872332028045
+    }
+  },
+  "sdk_1_1_default": {
+    "binary_sha256": "e0788627b0c03136702fb176956894d5cadf656f0c860809af0058115721f0cc",
+    "mode": "on",
+    "mismatched_outputs": {
+      "left_index": 0,
+      "left_middle": 0,
+      "left_ring": 0,
+      "left_pinky": 0,
+      "right_index": 0,
+      "right_middle": 0,
+      "right_ring": 0,
+      "right_pinky": 0,
+      "clip": 0
+    },
+    "frames": {
+      "left_index": 10,
+      "left_middle": 10,
+      "left_ring": 10,
+      "left_pinky": 10,
+      "right_index": 10,
+      "right_middle": 10,
+      "right_ring": 10,
+      "right_pinky": 10,
+      "clip": 231
+    },
+    "gap_err_mm": {
+      "mean": 4.465596268585337,
+      "p95": 18.026872332028045
+    }
+  },
+  "sdk_1_1_off": {
+    "binary_sha256": "e0788627b0c03136702fb176956894d5cadf656f0c860809af0058115721f0cc",
+    "mode": "off",
+    "mismatched_outputs": {
+      "left_index": 0,
+      "left_middle": 0,
+      "left_ring": 0,
+      "left_pinky": 0,
+      "right_index": 0,
+      "right_middle": 0,
+      "right_ring": 0,
+      "right_pinky": 0,
+      "clip": 0
+    },
+    "frames": {
+      "left_index": 10,
+      "left_middle": 10,
+      "left_ring": 10,
+      "left_pinky": 10,
+      "right_index": 10,
+      "right_middle": 10,
+      "right_ring": 10,
+      "right_pinky": 10,
+      "clip": 231
+    },
+    "gap_err_mm": {
+      "mean": 2.9896496362993994,
+      "p95": 6.461277848494568
+    }
+  },
+  "state_machine_test": {
+    "binary_sha256": "e0788627b0c03136702fb176956894d5cadf656f0c860809af0058115721f0cc",
+    "sequences": {
+      "left.default": 5,
+      "left.independent": 10,
+      "left.switch_off": 5,
+      "left.idempotent_off": 1,
+      "left.invalid_off": 3,
+      "left.reset_off": 6,
+      "left.reload_off": 6,
+      "left.failed_reload_off": 4,
+      "left.switch_on": 5,
+      "left.idempotent_on": 1,
+      "left.invalid_on": 3,
+      "left.reset_on": 6,
+      "left.reload_on": 6,
+      "left.failed_reload_on": 4,
+      "left.changed_cal_off": 10,
+      "left.changed_cal_on": 10,
+      "right.default": 5,
+      "right.independent": 10,
+      "right.switch_off": 5,
+      "right.idempotent_off": 1,
+      "right.invalid_off": 3,
+      "right.reset_off": 6,
+      "right.reload_off": 6,
+      "right.failed_reload_off": 4,
+      "right.switch_on": 5,
+      "right.idempotent_on": 1,
+      "right.invalid_on": 3,
+      "right.reset_on": 6,
+      "right.reload_on": 6,
+      "right.failed_reload_on": 4,
+      "right.changed_cal_off": 10,
+      "right.changed_cal_on": 10
+    }
+  }
+}

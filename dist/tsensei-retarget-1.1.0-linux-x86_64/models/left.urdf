@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="tsensei_hand_left_20261116">
+  <link name="hand_base_link" />
+  <link name="index_mcp_carrier_link" />
+  <link name="index_proximal_phalanx_link" />
+  <link name="index_middle_phalanx_link" />
+  <link name="index_distal_phalanx_link" />
+  <link name="middle_mcp_carrier_link" />
+  <link name="middle_proximal_phalanx_link" />
+  <link name="middle_middle_phalanx_link" />
+  <link name="middle_distal_phalanx_link" />
+  <link name="ring_mcp_carrier_link" />
+  <link name="ring_proximal_phalanx_link" />
+  <link name="ring_middle_phalanx_link" />
+  <link name="ring_distal_phalanx_link" />
+  <link name="little_mcp_carrier_link" />
+  <link name="little_proximal_phalanx_link" />
+  <link name="little_middle_phalanx_link" />
+  <link name="little_distal_phalanx_link" />
+  <link name="thumb_base_axis1_carrier_link" />
+  <link name="thumb_metacarpal_link" />
+  <link name="thumb_proximal_phalanx_link" />
+  <link name="thumb_distal_phalanx_link" />
+  <joint name="index_mcp_flexion_joint" type="revolute">
+    <parent link="hand_base_link" />
+    <child link="index_mcp_carrier_link" />
+    <origin rpy="1.4508509931644664 0.42625833852376749 3.0846157746992446" xyz="-0.0035002959033684079 -0.026067215557077018 -0.0014307722306180061" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="index_mcp_swing_joint" type="revolute">
+    <parent link="index_mcp_carrier_link" />
+    <child link="index_proximal_phalanx_link" />
+    <origin rpy="1.570796326794897 1.332267629550188e-15 2.000558605891626" xyz="0.01819644753826301 0.01934035410707653 -3.213948664010369e-06" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="-0.3490658503988659" upper="0.3490658503988659" velocity="1.0" />
+  </joint>
+  <joint name="index_pip_flexion_joint" type="revolute">
+    <parent link="index_proximal_phalanx_link" />
+    <child link="index_middle_phalanx_link" />
+    <origin rpy="1.570796326794897 -1.196739980795468 -3.141592653589791" xyz="0.04199999999999988 -6.938893903907228e-18 -0.02699999999999806" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="index_dip_flexion_joint" type="revolute">
+    <parent link="index_middle_phalanx_link" />
+    <child link="index_distal_phalanx_link" />
+    <origin rpy="0 0 0.1290378382191688" xyz="-0.005311413721872743 0.02584644819457978 -1.082467449009528e-15" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="middle_mcp_flexion_joint" type="revolute">
+    <parent link="hand_base_link" />
+    <child link="middle_mcp_carrier_link" />
+    <origin rpy="1.5707963267948966 0.42976227909668024 3.1344499886106463" xyz="-0.0035002959033684062 -8.6068686397637421e-05 -0.0009999999996577187" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="middle_mcp_swing_joint" type="revolute">
+    <parent link="middle_mcp_carrier_link" />
+    <child link="middle_proximal_phalanx_link" />
+    <origin rpy="1.570796326794897 1.77635683940025e-15 2.000558605891578" xyz="0.01665103733934734 0.01863204109923749 -3.213948648701e-06" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="-0.3490658503988659" upper="0.3490658503988659" velocity="1.0" />
+  </joint>
+  <joint name="middle_pip_flexion_joint" type="revolute">
+    <parent link="middle_proximal_phalanx_link" />
+    <child link="middle_middle_phalanx_link" />
+    <origin rpy="1.570796326794897 -1.196739980795602 -3.141592653589792" xyz="0.04200000000000054 0 -0.02529999999999856" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="middle_dip_flexion_joint" type="revolute">
+    <parent link="middle_middle_phalanx_link" />
+    <child link="middle_distal_phalanx_link" />
+    <origin rpy="-6.938893903907228e-17 2.220446049250313e-16 0.1290378382191328" xyz="-0.007869173744139264 0.0323624180892669 -7.240437633129759e-16" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="ring_mcp_flexion_joint" type="revolute">
+    <parent link="hand_base_link" />
+    <child link="ring_mcp_carrier_link" />
+    <origin rpy="1.6667660125609913 0.42864098926106908 -3.1087726476133182" xyz="-0.003500295903368407 0.023988448759532415 -0.0081445038539247599" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="ring_mcp_swing_joint" type="revolute">
+    <parent link="ring_mcp_carrier_link" />
+    <child link="ring_proximal_phalanx_link" />
+    <origin rpy="1.570796326794897 1.13242748511766e-14 2.000558605891586" xyz="0.0181964475382639 0.01934035410707572 -3.213948664104044e-06" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="-0.3490658503988659" upper="0.3490658503988659" velocity="1.0" />
+  </joint>
+  <joint name="ring_pip_flexion_joint" type="revolute">
+    <parent link="ring_proximal_phalanx_link" />
+    <child link="ring_middle_phalanx_link" />
+    <origin rpy="1.570796326794896 -1.196739980795457 -3.141592653589781" xyz="0.04199999999999999 -3.469446951953614e-18 -0.02699999999999791" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="ring_dip_flexion_joint" type="revolute">
+    <parent link="ring_middle_phalanx_link" />
+    <child link="ring_distal_phalanx_link" />
+    <origin rpy="0 0 0.1290378382192179" xyz="-0.005311413721872646 0.0258464481945797 -4.718447854656915e-16" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="little_mcp_flexion_joint" type="revolute">
+    <parent link="hand_base_link" />
+    <child link="little_mcp_carrier_link" />
+    <origin rpy="1.7043559433280664 0.42725082875539505 -3.0931711956586239" xyz="-0.0035002959033685163 0.045215191662985862 -0.018767082675433741" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="little_mcp_swing_joint" type="revolute">
+    <parent link="little_mcp_carrier_link" />
+    <child link="little_proximal_phalanx_link" />
+    <origin rpy="1.570796326794895 -1.998401444325282e-15 2.000558605891562" xyz="0.01819644753826797 0.01934035410707582 -3.213948663885469e-06" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="-0.3490658503988659" upper="0.3490658503988659" velocity="1.0" />
+  </joint>
+  <joint name="little_pip_flexion_joint" type="revolute">
+    <parent link="little_proximal_phalanx_link" />
+    <child link="little_middle_phalanx_link" />
+    <origin rpy="1.570796326794895 -1.325821170268655 3.141592653589792" xyz="0.03950000000000077 -6.938893903907228e-18 -0.02180999999999883" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="little_dip_flexion_joint" type="revolute">
+    <parent link="little_middle_phalanx_link" />
+    <child link="little_distal_phalanx_link" />
+    <origin rpy="-0.00627119798572752 0.02507512362385267 -0.0001219811639855102" xyz="-0.00630324540645583 0.02522437520507719 0.0002067551582398269" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.57" velocity="1.0" />
+  </joint>
+  <joint name="thumb_base_rotation_1_joint" type="revolute">
+    <parent link="hand_base_link" />
+    <child link="thumb_base_axis1_carrier_link" />
+    <origin rpy="0.35982536134702964 0.20380723004130577 -1.5107941390476678" xyz="-0.0061115590289906657 -0.017194911964842286 -0.05307703223894665" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="2.2689280275926285" velocity="1.0" />
+  </joint>
+  <joint name="thumb_base_rotation_2_joint" type="revolute">
+    <parent link="thumb_base_axis1_carrier_link" />
+    <child link="thumb_metacarpal_link" />
+    <origin rpy="1.5707963267948968 -1.4508665818100004 -0.16657232709298109" xyz="0.022315626236230363 3.4694469519536142e-18 -0.012300064175522575" />
+    <axis xyz="0 0 -1" />
+    <limit effort="1.0" lower="0.0" upper="1.7453292519943295" velocity="1.0" />
+  </joint>
+  <joint name="thumb_mcp_flexion_joint" type="revolute">
+    <parent link="thumb_metacarpal_link" />
+    <child link="thumb_proximal_phalanx_link" />
+    <origin rpy="0.5275107839616224 -0.9084965891297185 -2.287959161610072" xyz="0.05166894259260281 -6.938893903907228e-18 -0.005292075017664846" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.5707963267948966" velocity="1.0" />
+  </joint>
+  <joint name="thumb_ip_flexion_joint" type="revolute">
+    <parent link="thumb_proximal_phalanx_link" />
+    <child link="thumb_distal_phalanx_link" />
+    <origin rpy="2.498001805406602e-16 -4.218847493575595e-15 0.1290378382192325" xyz="-0.005311413721872944 0.02584644819457699 -1.457167719820518e-15" />
+    <axis xyz="0 0 1" />
+    <limit effort="1.0" lower="0.0" upper="1.5707963267948966" velocity="1.0" />
+  </joint>
+</robot>

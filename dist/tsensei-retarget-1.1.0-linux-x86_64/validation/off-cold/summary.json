@@ -1,0 +1,323 @@
+{
+  "model": "TsenseI_v3_2_withid",
+  "mode": "cold",
+  "pinch_enabled": false,
+  "model_directory": "native/models",
+  "reference_method": "Upstream Python solver rerun on the selected URDF and external calibration. Only the input landmarks from the repository demo are reused.",
+  "profile": {
+    "name": "hand_profile.yaml",
+    "sha256": "14cd1ee7dbbf1465c2feb04fefb2b28cd8a602ef9d08de9184f7c6defc2bf7c7"
+  },
+  "models": {
+    "left": {
+      "urdf": {
+        "name": "left.urdf",
+        "sha256": "eb30e1e8088b1e20838a9656c25b0e1116012da9996a9b926e32f3623833666b"
+      },
+      "keypoints": {
+        "name": "robot_keypoints_21.yaml",
+        "sha256": "dc6d93c1573b023db48cb877387b37e1b232898fa1bd28abd91f0511cb3070e7"
+      }
+    },
+    "right": {
+      "urdf": {
+        "name": "right.urdf",
+        "sha256": "21695376ebcdb70eb7f9a71dd2bfb5738d8bc0d78dc894d13bb5ce7e94e7636c"
+      },
+      "keypoints": {
+        "name": "robot_keypoints_21_right.yaml",
+        "sha256": "7633cc341a7d4519ca4590823394627e7c47e132dfa0ab7480e2df05aac99521"
+      }
+    }
+  },
+  "source_commit": "384b1187b25090cd8a926be5936b46782e19cc28",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "PyYAML": "6.0.3",
+    "daqp": "0.8.7"
+  },
+  "random_seed": 87234515,
+  "reference_sha256": "313f5a3d62eed0af0bf0fda1cb318caa7e6f8b35f0d1eb2cb6eff3fd5ddd40e0",
+  "library_sha256": "e0788627b0c03136702fb176956894d5cadf656f0c860809af0058115721f0cc",
+  "tolerance_rad": 1e-05,
+  "acceptance": "All 64 bits of every angle must match, including signed zero.",
+  "math_threads": 1,
+  "sequences": [
+    {
+      "name": "left_presets",
+      "side": "left",
+      "frames": 36,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 36,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 720,
+      "worst": {
+        "frame_index": 0,
+        "pose": "neutral",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.0,
+        "native_rad": 0.0
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "left_camera",
+      "side": "left",
+      "frames": 36,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 36,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 720,
+      "worst": {
+        "frame_index": 0,
+        "pose": "neutral",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.0,
+        "native_rad": 0.0
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "left_repository_demo",
+      "side": "left",
+      "frames": 192,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 192,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 3840,
+      "worst": {
+        "frame_index": 0,
+        "pose": "Neutral",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 5.073498089505493e-18,
+        "native_rad": 5.073498089505493e-18
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "left_random",
+      "side": "left",
+      "frames": 60,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 60,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 1200,
+      "worst": {
+        "frame_index": 0,
+        "pose": "noisy_fk",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.27590457724459677,
+        "native_rad": 0.27590457724459677
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "left_random_camera",
+      "side": "left",
+      "frames": 60,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 60,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 1200,
+      "worst": {
+        "frame_index": 0,
+        "pose": "noisy_fk",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.17994329701381284,
+        "native_rad": 0.17994329701381284
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "right_presets",
+      "side": "right",
+      "frames": 36,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 36,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 720,
+      "worst": {
+        "frame_index": 0,
+        "pose": "neutral",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.0,
+        "native_rad": 0.0
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "right_camera",
+      "side": "right",
+      "frames": 36,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 36,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 720,
+      "worst": {
+        "frame_index": 0,
+        "pose": "neutral",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.0,
+        "native_rad": 0.0
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "right_random",
+      "side": "right",
+      "frames": 60,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 60,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 1200,
+      "worst": {
+        "frame_index": 0,
+        "pose": "noisy_fk",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.16476117852380448,
+        "native_rad": 0.16476117852380448
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    },
+    {
+      "name": "right_random_camera",
+      "side": "right",
+      "frames": 60,
+      "reference_failed": 0,
+      "native_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 60,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "compared_angles": 1200,
+      "worst": {
+        "frame_index": 0,
+        "pose": "noisy_fk",
+        "joint": "index_mcp_flexion_joint",
+        "abs_error_rad": 0.0,
+        "python_rad": 0.14598896217740395,
+        "native_rad": 0.14598896217740395
+      },
+      "first_bit_difference": null,
+      "rms_error_rad": 0.0
+    }
+  ],
+  "frames": 576,
+  "compared_angles": 11520,
+  "reference_failed": 0,
+  "native_failed": 0,
+  "over_tolerance_frames": 0,
+  "exact_frames": 576,
+  "bit_mismatched_angles": 0,
+  "signed_zero_mismatches": 0,
+  "first_bit_difference": null,
+  "by_side": {
+    "left": {
+      "frames": 384,
+      "compared_angles": 7680,
+      "native_failed": 0,
+      "reference_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 384,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "max_abs_error_rad": 0.0,
+      "rms_error_rad": 0.0
+    },
+    "right": {
+      "frames": 192,
+      "compared_angles": 3840,
+      "native_failed": 0,
+      "reference_failed": 0,
+      "over_tolerance_frames": 0,
+      "exact_frames": 192,
+      "bit_mismatched_angles": 0,
+      "signed_zero_mismatches": 0,
+      "max_abs_error_rad": 0.0,
+      "rms_error_rad": 0.0
+    }
+  },
+  "max_abs_error_rad": 0.0,
+  "rms_error_rad": 0.0,
+  "passed": true,
+  "calibration_checks": {
+    "left": {
+      "modified_tip_max_delta_rad": 0.19500530630775648,
+      "modified_tip_changes_output": true,
+      "wrong_side_rejected": true,
+      "malformed_file_rejected": true,
+      "failed_reload_preserves_state": true,
+      "successful_reload_matches_new_handle": true
+    },
+    "right": {
+      "modified_tip_max_delta_rad": 0.19583632282374572,
+      "modified_tip_changes_output": true,
+      "wrong_side_rejected": true,
+      "malformed_file_rejected": true,
+      "failed_reload_preserves_state": true,
+      "successful_reload_matches_new_handle": true
+    }
+  },
+  "pinch_switch_checks": {
+    "left": {
+      "starts_in_default_mode": true,
+      "pinch_pose_distinguishes_modes": true,
+      "disable_starts_fresh": true,
+      "disable_again_keeps_history": true,
+      "invalid_values_preserve_history": true,
+      "enable_starts_fresh": true,
+      "enable_again_keeps_history": true
+    },
+    "right": {
+      "starts_in_default_mode": true,
+      "pinch_pose_distinguishes_modes": true,
+      "disable_starts_fresh": true,
+      "disable_again_keeps_history": true,
+      "invalid_values_preserve_history": true,
+      "enable_starts_fresh": true,
+      "enable_again_keeps_history": true
+    }
+  }
+}
